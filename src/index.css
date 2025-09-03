@@ -1,0 +1,90 @@
+#root {
+  margin: auto;
+}
+
+body {
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+.title {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button[type="submit"],
+button[type="reset"] {
+  align-self: center;
+  color: white;
+  border-radius: 8px;
+  border: 1px solid black;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+button[type="submit"] {
+  background-color: blue;
+}
+button[type="submit"]:hover {
+  background-color: rgb(0, 0, 255, 0.5);
+  color: black;
+  font-weight: 700;
+}
+
+button[type="reset"] {
+  background-color: red;
+}
+
+button[type="reset"]:hover {
+  background-color: rgb(255, 0, 0, 0.5);
+  color: black;
+  font-weight: 700;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+  min-width: 500px;
+}
+
+input {
+  padding: 1rem;
+  font-size: 20px;
+  border-radius: 1rem;
+  border: 1px solid black;
+  width: 100%;
+}
+
+.container-prompt {
+  margin-top: -20px;
+  position: relative;
+  height: fit-content;
+}
+
+.prompt {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  background-color: white;
+}
+
+.list {
+  padding: 10px 0;
+  border: 0.5px Solid grey;
+  cursor: pointer;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  max-width: 200px;
+  margin: auto;
+}

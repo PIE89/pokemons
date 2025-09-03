@@ -1,0 +1,14 @@
+{
+  POKEMONS: [
+    { id: 1, name: "BulBul" },
+    { id: 2, name: "Charmander" },
+    { id: 3, name: "Squirtle" },
+    { id: 4, name: "Pikachu" },
+    { id: 5, name: "Jigglypuff" },
+    { id: 6, name: "Meowth" },
+    { id: 7, name: "Eevee" },
+    { id: 8, name: "Snorlax" },
+    { id: 9, name: "Gengar" },
+    { id: 10, name: "Mewtwo" },
+  ],
+}
